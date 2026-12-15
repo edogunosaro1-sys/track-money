@@ -20,7 +20,7 @@
   <a href="https://readme-i18n.com/zh/we-promise/sure">中文</a>
 </p>
 
-# Sure: The personal finance app for everyone
+#Money Tracker: The personal finance app for everyone
 
 <b>Get
 involved: [Discord](https://discord.gg/36ZGBsxYEK) • [Website](https://sure.am) • [Issues](https://github.com/we-promise/sure/issues)</b>
