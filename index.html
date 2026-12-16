@@ -1,1 +1,18 @@
+<html>
+<head><title>Money Tracker</title></head>
+<body style="text-align:center; font-family:sans-serif">
+<img src="IMG-20261215-WA8511.jpg" width="120">
+<h1>Money Tracker</h1>
+<p>Balance: ₦<span id="bal">0</span></p>
+<input id="amt" type="number" placeholder="Enter amount">
+<br><br>
+<button onclick="add()">Add Money</button>
+<button onclick="spend()">Spend Money</button>
+<script>
+let b=0;
+function add(){ b+=Number(document.getElementById('amt').value); document.getElementById('bal').innerText=b; }
+function spend(){ b-=Number(document.getElementById('amt').value); document.getElementById('bal').innerText=b; }
+</script>
+</body>
+</html>
 
